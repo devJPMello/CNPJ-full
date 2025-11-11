@@ -160,7 +160,7 @@ TRAILLER_COLUNAS = [
 # (<nome_do_indice>,<tabela>,<coluna>)
 INDICES = [
     ('empresas_cnpj', EMPRESAS, EMP_CNPJ),
-    ('empresas_raiz', EMPRESAS, 'substr({},0,9)'.format(EMP_CNPJ)),
+    ('empresas_raiz', EMPRESAS, 'substr({},0,12)'.format(EMP_CNPJ)),
     ('socios_cnpj', SOCIOS, SOC_CNPJ),
     ('socios_cpf_cnpj', SOCIOS, SOC_CNPJ_CPF_SOCIO),
     ('socios_nome', SOCIOS, SOC_NOME_SOCIO),

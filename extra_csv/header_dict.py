@@ -1,7 +1,7 @@
 
 def get_header_index(column):
     header = {
-        'cnpj': 0,
+        'cnpj': '',
         'matriz_filial': 1,
         'razao_social': 2,
         'nome_fantasia' : 3,
